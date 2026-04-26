@@ -10,7 +10,7 @@ description: The canonical Result<T> implementation for this codebase, plus guid
 - **Curriculum phase 4 and later.** Phase 4 introduces `Result<T>` with the first write endpoint. Before phase 4, throwing on errors is fine because no errors are possible — there are only reads of seeded data.
 - After phase 4, *every* handler that can fail in a predictable way returns a `Result`.
 
-If `.claude/state.md` says we're at phase 0–3, suggest deferring the introduction. If we're past phase 4, this is the law.
+If `.claude/state.yml` says we're at phase 0–3, suggest deferring the introduction. If we're past phase 4, this is the law.
 
 ## The principle
 
